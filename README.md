@@ -6,7 +6,9 @@ Destigmatization Toolkit: a 222-source reference on psychoactive plant medicine 
 
 ## Repository contents
 
-`404.html`, `fix_site30.py`, `index.html`, `robots.txt`, `sitemap.xml`, `vercel.json`, `verification.json`
+`404.html`, `fix_site30.py`, `index.html`, `robots.txt`, `sitemap.xml`, `vercel.json`, `verification.json`, `img/plates/` (public-domain botanical plates, duotoned; credits on the home view), favicon set (`favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest`).
+
+`.vercelignore` keeps work files (`CLAUDE.md`, `AGENTS.md`, `README.md`, `*.py`) in the repo but off the live site.
 
 ## Local development
 
