@@ -212,7 +212,7 @@ body[data-page="start"] .scope-line{display:none}
 .six::before{content:"";position:absolute;inset:auto -20% -40% auto;width:70vw;height:70vw;max-width:900px;max-height:900px;background:radial-gradient(closest-side,rgba(201,182,255,.16),rgba(201,182,255,0));pointer-events:none}
 .six-in{max-width:1180px;width:100%;position:relative}
 .six-kicker{font-family:var(--mono);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:1.4rem}
-.six-kicker b{font-weight:500;color:var(--cream)}
+.six-kicker b{font-weight:500;color:var(--cream)}.six-kicker a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 .six-q{font-family:var(--serif);font-weight:700;font-optical-sizing:auto;font-size:clamp(2.5rem,7.4vw,6.6rem);line-height:.98;letter-spacing:-.025em;color:var(--cream);max-width:15ch;margin-bottom:clamp(1.5rem,3vw,2.4rem)}
 .six-q em{font-style:italic;font-weight:600;color:var(--gold)}
 .pills{display:flex;flex-wrap:wrap;gap:.6rem .65rem;list-style:none;margin:0 0 clamp(1.6rem,3vw,2.4rem);padding:0;max-width:1000px}
@@ -346,7 +346,7 @@ body[data-page="start"] .scope-line{display:none}
     <div id="page-start" class="page">
 <section class="six" aria-labelledby="six-q">
 <div class="six-in">
-<p class="six-kicker"><b>The Destigmatization Toolkit</b><span class="dot"> · </span>by RN Collins</p>
+<p class="six-kicker"><b>The Destigmatization Toolkit</b><span class="dot"> · </span>by <a href="https://rn-selected-work.vercel.app/" target="_blank" rel="noopener">RN Collins</a></p>
 <h1 class="six-q" id="six-q">How do you talk about <em>psychedelics</em> with…</h1>
 <ul class="pills" aria-label="Choose who you are talking to">
 <li><a class="pill" href="#foundation/foundation-sii" onclick="nav('foundation','foundation-sii');return false;" aria-label="your doctor: Clinician or Researcher pathway">your doctor<small aria-hidden="true">Clinician or Researcher</small></a></li>
@@ -1480,9 +1480,9 @@ body[data-page="start"] .scope-line{display:none}
   <div class="contact-card dark-card">
         <h3 class="cc-title" style="color:var(--cream)">More by RN Collins</h3>
     <div class="cc-author-name" style="color:#E4DCEC">Made by RN Collins</div>
-    <div class="cc-email" style="margin-top:.35rem"><a href="https://rn-selected-work.vercel.app/work" target="_blank" rel="noopener" style="color:var(--gold-lt);font-family:var(--head);font-size:.82rem">rn-selected-work.vercel.app</a></div>
+    <div class="cc-email" style="margin-top:.35rem"><a href="https://rn-selected-work.vercel.app/" target="_blank" rel="noopener" style="color:var(--gold-lt);font-family:var(--head);font-size:.82rem">rn-selected-work.vercel.app</a></div>
     <p class="cc-body" style="color:#D9D0E4;margin-top:.75rem">Research infrastructure, legal reference builds, custom document systems, and more. Built by the same hands that built this toolkit.</p>
-    <a href="https://rn-selected-work.vercel.app/work" target="_blank" rel="noopener" class="cc-btn gold-btn">All tools and projects →</a>
+    <a href="https://rn-selected-work.vercel.app/" target="_blank" rel="noopener" class="cc-btn gold-btn">All tools and projects →</a>
   </div>
 </div>
 
@@ -1549,5 +1549,5 @@ window.addEventListener('resize',checkMobile);
 function readRoute(replace){const parts=location.hash.replace('#','').split('/'),id=parts[0],anchor=parts[1];if(AP.includes(id))nav(id,anchor,replace);}window.addEventListener('popstate',()=>readRoute(true));(function(){readRoute(true);})();</script>
 
 
-<div class="made-by">Made by <a href="https://rn-selected-work.vercel.app/work" target="_blank" rel="noopener">RN Collins</a>.</div>
+<div class="made-by">Made by <a href="https://rn-selected-work.vercel.app/" target="_blank" rel="noopener">RN Collins</a>.</div>
 <script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.getElementById('ca-modal');if(m&&m.style.display==='flex')m.style.display='none';}});</script></body></html>
